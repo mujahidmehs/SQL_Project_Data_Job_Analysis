@@ -22,7 +22,7 @@ WITH skills_demand AS (
 ), average_salary AS (
     SELECT
         skills_job_dim.skill_id,
-        skills,
+        skills_dim.skills,
         ROUND(AVG(salary_year_avg), 0) AS avg_salary
     FROM
         job_postings_fact
@@ -33,7 +33,8 @@ WITH skills_demand AS (
         AND salary_year_avg IS NOT NULL
         AND job_work_from_home = true
     GROUP BY
-        skills_job_dim.skill_id
+        skills_job_dim.skill_id,
+        skills_dim.skills
 )
 
 SELECT
@@ -67,7 +68,8 @@ WHERE
     salary_year_avg IS NOT NULL AND
     job_work_from_home = true
 GROUP BY
-    skills_job_dim.skill_id
+    skills_dim.skill_id,
+    skills_dim.skills
 HAVING
     COUNT(skills_job_dim.job_id) > 10
 ORDER BY
