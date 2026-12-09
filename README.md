@@ -6,8 +6,7 @@
 Driven by a quest to navigate the data analyst job market more effectively, this project was born from a desire to pin-point top-paid and in-demand skills, streamlining others work to find optimal jobs.
 
 Data hails from my mentor Luke Barrousse [ SQL COURSE ] (https://lukebarousse.com/sql). It's packed with insights on job titles, salaries, location and essential skills.
-
-###The questions I wanted to answer through my SQL queries were:
+### The questions I wanted to answer through my SQL queries were:
 1. What are the top-paying jobs for my role?
 2. What are the skills required for these top-paying roles?
 3. What are the most in-demand skills for my role?
